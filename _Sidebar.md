@@ -1,5 +1,6 @@
 ### Pallas documentation
 
+- [Home](Home)
 - Resources (/api)
   - Users (/users)
-    - [Get all users](get-all-users)
+    - [Get all users](Get-all-users)
