@@ -4,4 +4,4 @@
 
 ##### Users (/users)
 
-- [Get all users](./resources/users/get-all-users.md)
+- [Get all users](get-all-users)
