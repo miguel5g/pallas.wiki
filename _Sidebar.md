@@ -10,7 +10,7 @@
     - [Get all users](Get-all-users)
     - [Get user by id](Get-user-by-id)
   - Tasks (/tasks)
-    - Create task _(Missing doc)_
+    - [Create task](Create-task)
     - Delete task by id _(Missing doc)_
     - Get all tasks _(Missing doc)_
     - Get task by id _(Missing doc)_
