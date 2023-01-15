@@ -11,7 +11,7 @@
     - [Get user by id](Get-user-by-id)
   - Tasks (/tasks)
     - [Create task](Create-task)
-    - Delete task by id _(Missing doc)_
+    - [Delete task by id](Delete-task-by-id)
     - Get all tasks _(Missing doc)_
     - Get task by id _(Missing doc)_
     - Update task by id _(Missing doc)_
