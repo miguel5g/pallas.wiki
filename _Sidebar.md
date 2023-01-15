@@ -3,7 +3,7 @@
 - [Home](Home)
 - Resources (/api)
   - Authentication (/auth)
-    - Sign in _(Missing doc)_
+    - [Sign in](Sign-in)
     - Sign out _(Missing doc)_
   - Users (/users)
     - [Create user](Create-user)
