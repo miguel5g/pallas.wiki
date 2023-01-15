@@ -4,7 +4,7 @@
 - Resources (/api)
   - Authentication (/auth)
     - [Sign in](Sign-in)
-    - Sign out _(Missing doc)_
+    - [Sign out](Sign-out)
   - Users (/users)
     - [Create user](Create-user)
     - [Get all users](Get-all-users)
