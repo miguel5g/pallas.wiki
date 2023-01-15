@@ -12,6 +12,6 @@
   - Tasks (/tasks)
     - [Create task](Create-task)
     - [Delete task by id](Delete-task-by-id)
-    - Get all tasks _(Missing doc)_
+    - [Get all tasks](Get-all-tasks)
     - Get task by id _(Missing doc)_
     - Update task by id _(Missing doc)_
