@@ -42,3 +42,42 @@ npm run docker:dev:up
 ```bash
 npm run start:dev
 ```
+
+<!-- TODO: list development endpoints -->
+
+## How to contribute to the project
+
+We appreciate contributions to this project and are grateful for your help in making it better. Here's how you can get started:
+
+1. Fork the repository:
+
+Click the "Fork" button in the upper-right corner of the repository page to create a copy of the project in your own GitHub account.
+
+2. Clone the repository:
+
+```bash
+git clone https://github.com/[YOUR_USERNAME]/pallas.git
+cd pallas
+```
+
+3. Create a new branch:
+
+```bash
+git checkout -b [BRANCH_NAME]
+```
+
+4. Make changes and commit them:
+
+Make your changes to the code and commit them with a descriptive message.
+
+5. Push the changes to your forked repository:
+
+```bash
+git push origin [BRANCH_NAME]
+```
+
+6. Create a pull request:
+
+Go to the original repository page and click the "New pull request" button. Choose the branch you just submitted and submit the pull request with a description of your changes.
+
+We'll review your changes and discuss them with you before merging them into the main codebase. Thanks for contributing!
