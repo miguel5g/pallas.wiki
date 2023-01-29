@@ -43,7 +43,14 @@ npm run docker:dev:up
 npm run start:dev
 ```
 
-<!-- TODO: list development endpoints -->
+Congratulations! The project is now running and accessible at the following URLs and servers:
+
+API: `http://localhost:4000`
+SMTP Client: `http://localhost:1080`
+SMTP Server: `smtp://localhost:1080`
+MySQL Container: `mysql://root:pallas@localhost:3306/pallas`
+
+Enjoy using the project!
 
 ## How to contribute to the project
 
