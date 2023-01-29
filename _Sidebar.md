@@ -1,7 +1,7 @@
 ### Pallas documentation
 
 - [Home](Home)
-  - [How to execute](#how-to-run-the-project-locally)
+  - [How to execute](https://github.com/miguel5g/pallas/wiki#how-to-run-the-project-locally)
 - Resources (/api)
   - Authentication (/auth)
     - [Sign in](Sign-in)
