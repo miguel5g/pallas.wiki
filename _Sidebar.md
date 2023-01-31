@@ -16,4 +16,4 @@
     - [Delete task by id](Delete-task-by-id)
     - [Get all tasks](Get-all-tasks)
     - [Get task by id](Get-task-by-id)
-    - Update task by id _(Missing doc)_
+    - [Update task by id](Update-task-by-id)
